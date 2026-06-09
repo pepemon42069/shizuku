@@ -1,0 +1,4 @@
+# pnpm 11 reads project settings here (moved out of package.json's "pnpm" field).
+# Allow esbuild (pulled in by tsx, the TS test runner) to run its install script.
+allowBuilds:
+  esbuild: true
